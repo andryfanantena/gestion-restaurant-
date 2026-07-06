@@ -20,7 +20,7 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::middleware('auth:sanctum')->group(function () {
+//Route::middleware('auth:sanctum')->group(function () {
 
     Route::get('/tables', [TableController::class, 'index'])
         ->name('api.tables.index');
@@ -31,4 +31,4 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::patch('/tables/{table}/statut', [TableController::class, 'updateStatut'])
         ->name('api.tables.update-statut');
 
-});
+//});
